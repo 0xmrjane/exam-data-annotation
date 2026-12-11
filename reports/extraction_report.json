@@ -1,0 +1,19 @@
+{
+  "set_1": {
+    "extracted": 96,
+    "missing_question_numbers": [
+      36,
+      53,
+      54,
+      55
+    ],
+    "duplicate_question_numbers": [],
+    "flag_counts": {}
+  },
+  "set_2": {
+    "extracted": 100,
+    "missing_question_numbers": [],
+    "duplicate_question_numbers": [],
+    "flag_counts": {}
+  }
+}
